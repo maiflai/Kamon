@@ -147,16 +147,16 @@ object BaseProject extends AutoPlugin {
     ),
     javacOptions := Seq(
       "-source",
-      "1.8",
+      "11",
       "-target",
-      "1.8",
+      "11",
       "-Xlint:-options",
       "-encoding",
       "UTF-8",
       "-XDignore.symbol.file"
     ),
     scalacOptions := Seq(
-      "-release:8",
+      "-release:11",
       "-feature",
       "-unchecked",
       "-deprecation",
